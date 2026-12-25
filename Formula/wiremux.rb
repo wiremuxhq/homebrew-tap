@@ -5,23 +5,23 @@ class Wiremux < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.1/wiremux-aarch64-apple-darwin.tar.gz"
-      sha256 "86e4921ca41e8a0a834d339e5a227cc877263de03e1b64a829da830fc676fb3a"
+      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.2/wiremux-aarch64-apple-darwin.tar.gz"
+      sha256 "2375840bfa2140fe63660bd11938a98eb009914bbbc24276536a00fd3b2792d6"
     end
     on_intel do
-      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.1/wiremux-x86_64-apple-darwin.tar.gz"
-      sha256 "cf21bf9c91aee7bf9411d231a35ef7c0df9cf9fa82bfcd7668cd79b3332df137"
+      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.2/wiremux-x86_64-apple-darwin.tar.gz"
+      sha256 "1df1180d80dd28e6290700f2df80d3319a9c36419c7062f12378f3f14397c93a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.1/wiremux-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5d271d74c2d29bdaacd83b477dc190e1995188c5cfe7cb0a44a329823a23348a"
+      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.2/wiremux-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "539327993ba2b8dc18710c3afcf71e0edcfa2e37db56ffc3c3b5b8518410c5c1"
     end
     on_arm do
-      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.1/wiremux-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a039f45aab12553f4238b0188c2018362071191c918e63b91baf661d47f8acba"
+      url "https://github.com/wiremuxhq/wiremux/releases/download/v0.12.2/wiremux-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ea46ce44bf22734acbf7740dd7f87f43136dafcaa98bcca804aba031371a9085"
     end
   end
 
